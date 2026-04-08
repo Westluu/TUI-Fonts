@@ -1,0 +1,11 @@
+{
+  "name": "tui-fonts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "probe:osc66": "node src/poc-2x-text.mjs --probe",
+    "demo:osc66": "node src/poc-2x-text.mjs",
+    "demo": "node src/ghostty-graphics-text.mjs",
+    "demo:ghostty": "node src/ghostty-graphics-text.mjs"
+  }
+}
